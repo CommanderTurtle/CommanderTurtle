@@ -74,7 +74,7 @@ gpu & local-only for just about everything so far!
 - 🟨JS&nbsp;&nbsp;• [make-it](https://app.shel.sh/make) -- "Make-It" - A fork of convert.to.it running entirely within a static page. <a href="https://a.shel.sh/#m:_o4rTmC(MEez-5PFY2eSyNe1zCQ*njM-s-G'ToqY7FTE6!-2LXG4mF1u.jIIt:-E6M($]I?;[jS2y)dD*2:z]BMkkVQNy8t(k8bFeiXNR2V7#m*pu$ckomlXz.Mtn+u4'/#tGjCkX]juN~54cciTD+YPcRRDDf#X5CV#oVA0&.JxE)o-Fi(3ViJ$d3y.1L_KIf$x;FVLjd#W?MGFO.+LHQE45+XEe7U/SQ[Ww-gZy:?=B;7D?AQG+XH2l_H#,-ysEQZjbt8HnQoNOj-(VsWyG$D=dBJkuv]!y~WI,q:+[!nV)TA9zwyDVc_giR#?;UqoZM8f4Bot[ZN+@W,h2Rb7j#udB*#n-nISeU442uCB]2=@D?_Exur)VvJ=?E[f5.4Z[su:qM]CopMb;FENR!9dd@dchh-,HNf?qE8vsCJmKOQ'GuP:#K)Kn-V/oqOAK*:,IxWvsG(HI+~LEVwAvJey+dvvJkg157UZLGIHzu@" title="Document Sharing"> With inbuilt document sharing</a> & OCR pipelines
 - 🟨JS&nbsp;&nbsp;• [Radio](https://app.shel.sh/radio) - A Radio. Made via script to turn omarchy QML into solely webapps - [CommanderTurtle/omarchy-webapp-shell](https://github.com/CommanderTurtle/omarchy-webapp-shell).
 - 🟨JS&nbsp;&nbsp;• [OCR](https://ocr.shel.sh) - Paddle OCR demo site - See WASM Source below.
-- 🟨JS&nbsp;&nbsp;• [OCR](https://tts.shel.sh) - Paradee TTS and Bark STT demo - See WASM Source below.
+- 🟨JS&nbsp;&nbsp;• [TTS / STT](https://tts.shel.sh) - Paradee TTS and Bark STT demo - See WASM Source below.
 - 🟨JS&nbsp;&nbsp;• [Comfystatic](https://app.shel.sh/comfy) - Share ComfyUI Workflows over a link - [CommanderTurtle/comfystatic](https://github.com/CommanderTurtle/comfystatic)
 - 🟨JS&nbsp;&nbsp;• [Muzstatic](https://app.shel.sh/muz) - Share and load music over a link - [CommanderTurtle/muzstatic](https://github.com/CommanderTurtle/muzstatic)
 
