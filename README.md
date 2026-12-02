@@ -60,6 +60,13 @@ gpu & local-only for just about everything so far!
 - <img src="./src/MCP-20px.svg" alt="MCP Icon" />ᴍᴄᴘ&nbsp;&nbsp;• [Fork--camofox-MCP](https://github.com/CommanderTurtle/archive--camofox-mcp) - a fork with maintained dependencies for Camofox MCP
 - 🟩Qᴍʟ&nbsp;&nbsp;• [Fork--omafile](https://github.com/CommanderTurtle/archive--omarchy-omafile) - a customized fork maintained for the Omarchy File Manager, omafile by xyzlab
 - <img src="./src/MCP-20px.svg" alt="MCP Icon" />ᴍᴄᴘ&nbsp;&nbsp;• [Fork--context-mode](https://github.com/CommanderTurtle/context-mode) - a fork of mksglu's original project. Added Hermes as a provider – and kept local-first.
+- ♓C++&nbsp;&nbsp;• [decisive-ninfer](https://github.com/CommanderTurtle/decisive-ninfer) - Adds Jev to Ninfer (see branches) - Merged into ninfer-all, ninfer-3090, and workstation-ninfer &nbsp;&nbsp; [₁](https://github.com/iamwavecut/ninfer-all) &nbsp;&nbsp; [₂](https://github.com/mgscreativa/ninfer-3090) &nbsp;&nbsp; [₃](https://github.com/igorls/ninfer)
+- ♓C++&nbsp;&nbsp;• [decisive-basalt](https://github.com/CommanderTurtle/decisive-basalt) - Adds Jev to Basalt (See branches)
+
+### WIP (Somewhat-Forks):
+
+- 🟩Qᴍʟ&nbsp;&nbsp;• [omarchy-alienware](https://github.com/CommanderTurtle/omarchy-alienware) - WIP additional [AWCC](https://github.com/tr1xem/AWCC) support for [chr0nzz/omarchy-alienware](https://github.com/chr0nzz/omarchy-alienware)
+- 🟧MDX&nbsp;&nbsp;• [Oh-My-Openshell](https://github.com/CommanderTurtle/oh-my-openshell) - WIP additional GUI and HTTPD for [nvidia/openshell](https://github.com/ai-openshell/openshell)
 
 ### Apps:
 
@@ -91,10 +98,21 @@ gpu & local-only for just about everything so far!
 
 ### Contributions:
 
-- Improved codec options in Omarchy's Transcoder Binary &nbsp;&nbsp; [₁](https://github.com/omacom/omarchy/pull/16329)
 - Added nvfp4 kv-cache support for `sm120` cards in vLLM 0.27.1 under asynchronous head DIMMs &nbsp;&nbsp; [₁](https://github.com/CommanderTurtle/fork--0.27.1--vllm-nvfp4-kv-sm120/tree/vllm-0.29.0-sm120) &nbsp;&nbsp; [₂](https://github.com/hikarioyama/vllm-nvfp4-kv-sm120/pull/2)
 - Added Jev/Decision Inference to Basalt and Ninfer &nbsp;&nbsp; [₁](https://github.com/jesdga95/basalt/pull/206) &nbsp;&nbsp; [₂](https://github.com/Neroued/ninfer/pull/387)
 - Contributed to Powershell's clipboard support in Wayland &nbsp;&nbsp; [₁](https://github.com/PowerShell/PowerShell/issues/26832#issuecomment-6646169311)
+- Merged Jev/Decision Inference to Ninfer-All and added Q8PLE expert & FP16 KV support &nbsp;&nbsp; [₁](https://github.com/iamwavecut/ninfer-all/pull/362) &nbsp;&nbsp; [₂](https://github.com/iamwavecut/ninfer-all/pull/372)
+- Improved codec options in Omarchy's Transcoder Binary &nbsp;&nbsp; [₁](https://github.com/omacom/omarchy/pull/16329)
+- Miscellaneous QoL adds to Omafile Manager in Omarchy &nbsp;&nbsp; [₁](https://github.com/chr0nzz/omarchy-omafile/pull/52) &nbsp;&nbsp; [₂](https://github.com/chr0nzz/omarchy-omafile/pull/53) &nbsp;&nbsp; [₃](https://github.com/chr0nzz/omarchy-omafile/pull/54) &nbsp;&nbsp; [₄](https://github.com/chr0nzz/omarchy-omafile/pull/55) &nbsp;&nbsp; [₅](https://github.com/chr0nzz/omarchy-omafile/pull/57)
+- Maintain official Macro Plugin for Omarchy, as well as Computer-Use Adapter &nbsp;&nbsp; [₁](https://github.com/omacom/omarchy-plugin-marketplace/issues/13674#issuecomment-6586547853) &nbsp;&nbsp; [₂](https://github.com/omacom/omarchy-plugin-marketplace/issues/13675#issuecomment-6679397360)
+- Craft-Apps Local AI inference additions:
+
+If `http://localhost:8000/v1` is reachable, Wingman <img width="20" height="20" alt="Wingman Icon" src="https://github.com/user-attachments/assets/5bbc4321-e757-4b55-9158-7d124d560023" /> can assist.
+
+| [craft-libs:feat/wingman](https://github.com/CommanderTurtle/craft-libs) - [#4681](https://github.com/storytold/craft-libs/pull/4681) | [deckcraft:feat/wingman](https://github.com/CommanderTurtle/deckcraft) - [#2530](https://github.com/storytold/deckcraft/pull/2530) | [designcraft:feat/wingman](https://github.com/CommanderTurtle/designcraft) - [#3458](https://github.com/storytold/designcraft/pull/3458) |
+|-|-|-|
+| [filmcraft:feat/wingman](https://github.com/CommanderTurtle/filmcraft) - [#5431](https://github.com/storytold/filmcraft/pull/5431) | [gridcraft:feat/wingman](https://github.com/CommanderTurtle/gridcraft) - [#4857](https://github.com/storytold/gridcraft/pull/4857) | [pdfcraft:feat/wingman](https://github.com/CommanderTurtle/pdfcraft) - [#8995](https://github.com/storytold/pdfcraft/pull/8995) |
+| [photocraft:feat/wingman](https://github.com/CommanderTurtle/photocraft) - [#18780](https://github.com/storytold/photocraft/pull/18780) | [soundcraft:feat/wingman](https://github.com/CommanderTurtle/soundcraft) - [#1998](https://github.com/storytold/soundcraft/pull/1998) | [wordcraft:feat/wingman](https://github.com/CommanderTurtle/wordcraft) - [#8264](https://github.com/storytold/wordcraft/pull/8264) |
 
 </details>
 
