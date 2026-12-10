@@ -62,6 +62,7 @@ gpu & local-only for just about everything so far!
 - <img src="./src/MCP-20px.svg" alt="MCP Icon" />ᴍᴄᴘ&nbsp;&nbsp;• [Fork--context-mode](https://github.com/CommanderTurtle/context-mode) - a fork of mksglu's original project. Added Hermes as a provider – and kept local-first.
 - ♓C++&nbsp;&nbsp;• [decisive-ninfer](https://github.com/CommanderTurtle/decisive-ninfer) - Adds Jev to Ninfer (see branches) - Merged into ninfer-all, ninfer-3090, and workstation-ninfer &nbsp;&nbsp; [₁](https://github.com/iamwavecut/ninfer-all) &nbsp;&nbsp; [₂](https://github.com/mgscreativa/ninfer-3090) &nbsp;&nbsp; [₃](https://github.com/igorls/ninfer)
 - ♓C++&nbsp;&nbsp;• [decisive-basalt](https://github.com/CommanderTurtle/decisive-basalt) - Adds Jev to Basalt (See branches)
+- ♓C++&nbsp;&nbsp;• [helium](https://github.com/CommanderTurtle/helium) - Adds a location sensor to Helium Profiles (See releases)
 
 ### WIP (Somewhat-Forks):
 
